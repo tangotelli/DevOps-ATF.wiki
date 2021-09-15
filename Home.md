@@ -1,6 +1,6 @@
-###Welcome to the DevOps-ATF wiki!
+### Welcome to the DevOps-ATF wiki!
 
-#####Primeros pasos
+##### Primeros pasos
 
 Este documento lo estoy escribiendo con [Markdown](https://markdown.es/). Markdown está **genial** (_qué bien me queda la negrita_). Es muy cómodo de usar.
 Voy a enumerar las razones por las que me resulta cómodo:
